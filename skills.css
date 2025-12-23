@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    ;
+}
+.header {
+    text-align: center;
+    padding: 25px 0;
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 32px;
+    color: #1e73be;
+}
+
+.header nav {
+    margin-top: 10px;
+}
+
+.header nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #555;
+    font-size: 15px;
+}
+
+.header nav a:hover,
+.header nav a.active {
+    color: #1e73be;
+    font-weight: bold;
+}
+
+.container {
+    padding: 20px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    color:purple;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+/* Skills */
+.skill {
+    margin-bottom: 10px;
+    
+}
+
+.skill p {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+
+.progress {
+    background: #ddd;
+    height: 12px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    border-radius: 10px;
+    background: linear-gradient(to right, #254068,rgb(136, 20, 139));
+}
+/* Skill percentages */
+.html { width: 85%; }
+.css { width: 75%; }
+.java{ width: 60%; }
+.git { width: 55%; }
+
+/* Strengths */
+.strength {
+    background: linear-gradient(to right, #0f4597,rgb(136, 55, 138) );
+    color: #fff;
+    padding: 15px;
+    border-radius: 14px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    border:dotted;
+}
+/* Navigation links */
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    padding: 8px 8px;
+  }
+  
+  /* Active page style */
+  nav a.active {
+    font-weight: bold;
+  }
+  
+  /* Hover effect */
+  nav a:hover {
+    color: blue;
+  }
+  nav {
+    display: flex;
+    justify-content: center; /* center horizontally */
+    align-items: center;
+    gap: 20px;               /* menu items gap */
+  }
+  .header{
+      color:blue;
+  }
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+
+    background: linear-gradient(
+        90deg,
+        #7b2ff7,
+        #f107a3,
+        #00c6ff
+    );
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.site-title {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+  
+  

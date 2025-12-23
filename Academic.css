@@ -1,0 +1,209 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+     
+    }
+    
+    .header {
+        text-align: center;
+        padding: 30px 0;
+        background: #7da0d3;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    
+    .header h1 {
+        margin: 0;
+        font-size: 32px;
+        color: #1e73be;
+    }
+    
+    .header nav {
+        margin-top: 10px;
+    }
+    
+    .header nav a {
+        margin: 0 12px;
+        text-decoration: none;
+        color: #555;
+        font-size: 25px;
+    }
+    
+    .header nav a:hover,
+    .header nav a.active {
+        color: #1e73be;
+        font-weight: bold;
+    }
+/* Section */
+.academic-section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+/* Title */
+.title {
+    text-align: center;
+    font-size: 35px;
+    color: #4b1d7a;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    text-align: center;
+    color: #666;
+    margin-bottom: 50px;
+    font-size: 16px;
+}
+
+/* Cards */
+.edu-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 35px;
+    position: relative;
+    transition: 0.4s;
+}
+
+.edu-card:hover {
+    transform: translateY(-8px) scale(1.01);
+}
+
+/* Icon */
+.icon {
+    position: absolute;
+    top: -25px;
+    right: 25px;
+    font-size: 40px;
+    background: rgb(240, 243, 243);
+    padding: 10px;
+    border-radius: 50%;
+}
+
+/* Text */
+.edu-card h2 {
+    font-size: 26px;
+    margin-bottom: 6px;
+}
+
+.edu-card h4 {
+    color: #444;
+    margin-bottom: 6px;
+}
+
+.edu-card span {
+    font-size: 14px;
+    color: #888;
+}
+
+.edu-card p {
+    margin-top: 15px;
+    line-height: 1.7;
+    color: #555;
+}
+
+/* School Card */
+.school-card {
+    border-left: 6px solid #6f42c1;
+    box-shadow: 0 30px 55px rgba(111, 66, 193, 0.35);
+}
+
+.school-card h2 {
+    color: #6f42c1;
+}
+
+/* College Card */
+.college-card {
+    border-left: 6px solid #e83e8c;
+    box-shadow: 0 15px 45px rgba(232, 62, 140, 0.35);
+}
+
+.college-card h2 {
+    color: #e83e8c;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .title {
+        font-size: 28px;
+    }
+
+    .edu-card {
+        padding: 20px;
+    }
+
+    .icon {
+        font-size: 32px;
+    }
+}/* Navigation links */
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    padding: 15px;
+  }
+  
+  /* Active page style */
+  nav a.active {
+    color: blue;
+    font-weight: bold;
+  }
+  
+  /* Hover effect */
+  nav a:hover {
+    color: blue;
+  }
+  nav {
+    display: flex;
+    justify-content: center; /* center horizontally */
+    align-items: center;
+    gap: 20px;               /* menu items gap */
+  }
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 65px;
+
+    background: linear-gradient(
+        90deg,
+        #7b2ff7,
+        #f107a3,
+        #00c6ff
+    );
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.site-title {
+    color: white;
+    font-size: 40px;
+    font-weight: 700;
+}
+.navbar nav a{
+    font-size: 20px;
+    font-weight: 600;
+}
+@media(max-width:768px){
+    .navbar nav a{
+        font-size:16px;
+    }
+    .site-title{
+        font-size:26px;
+    }
+}
+.academic-wrapper {
+    max-width: 1100px;
+    margin: auto;
+    background: #f6f3ff;   /* light lavender */
+    padding: 50px 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}

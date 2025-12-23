@@ -1,0 +1,122 @@
+body {
+
+        margin: 0;
+        font-family: Arial, sans-serif;
+        
+    
+}
+
+/* HEADER – SAME STYLE */
+.header {
+    text-align: center;
+    padding: 25px 0;
+    background: #7da0d3;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 32px;
+    color: #1e73be;
+}
+
+.header nav {
+    margin-top: 10px;
+}
+
+.header nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #555;
+    font-size: 15px;
+}
+
+.header nav a:hover,
+.header nav a.active {
+    color: #1e73be;
+    font-weight: bold;
+}
+
+/* CONTENT */
+.content {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+/* CARD */
+.card {
+    width: 500px;
+    background: rgb(120, 196, 226);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+    border:dotted;
+}
+
+.card h2 {
+    text-align: center;
+    color: #1e73be;
+    margin-bottom: 25px;
+}
+
+/* ROW STYLE (label – value) */
+.row {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    background: #f1f6fb;
+    border-left: 5px solid #1e73be;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.row span:first-child {
+    font-weight: bold;
+    color: #333;
+}
+/* Navigation links */
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    padding: 10px;
+  }
+  
+  /* Active page style */
+  nav a.active {
+    color: blue;
+    font-weight: bold;
+  }
+  
+  /* Hover effect */
+  nav a:hover {
+    color: blue;
+  }
+  nav {
+    display: flex;
+    justify-content: center; /* center horizontally */
+    align-items: center;
+    gap: 20px;               /* menu items gap */
+  }
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+
+    background: linear-gradient(
+        90deg,
+        #7b2ff7,
+        #f107a3,
+        #00c6ff
+    );
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.site-title {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}

@@ -1,0 +1,187 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    
+}
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 25px 0;
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 32px;
+    color: #1e73be;
+}
+
+.header nav {
+    margin-top: 10px;
+}
+
+.header nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #555;
+    font-size: 15px;
+}
+
+.header nav a:hover,
+.header nav a.active {
+    color: #1e73be;
+    font-weight: bold;
+}
+
+/* CONTENT */
+.content {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 60px auto;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+.card {
+    border:dashed;
+    width: 420px;
+    background: rgb(177, 222, 236);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+.card h2 {
+    text-align: center;
+    color: #1e73be;
+    margin-bottom: 20px;
+}
+
+/* FORM */
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #1e73be;
+}
+
+form button {
+    width: 100%;
+    padding: 10px;
+    background: #1e73be;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #155a96;
+}
+
+.contact-info {
+    width: 420px;
+    background: #e299e9;
+    padding: 0;                 /* image mela tight fit */
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+    overflow: hidden;           /* image overflow avoid */
+}
+
+/* IMAGE CONTAINER */
+.contact-img {
+    width: 100%;
+    height: 180px;              /* ✅ fixed dimension */
+}
+
+/* IMAGE FIT */
+.contact-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;          /* ✅ perfect fit */
+}
+
+/* CONTENT PADDING */
+.contact-info h2,
+.contact-info p {
+    padding: 0 25px;
+}
+
+.contact-info h2 {
+    margin-top: 20px;
+    color: #1e73be;
+}
+/* Navigation links */
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    padding: 10px;
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+
+    background: linear-gradient(
+        90deg,
+        #7b2ff7,
+        #f107a3,
+        #00c6ff
+    );
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.site-title {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+.thank-img {
+    width: 320px;        /* ippo irukkuradha vida perusa */
+    max-width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 23px 40px rgba(0,0,0,0.25);
+    margin-bottom: 20px;
+    border:solid;
+}
+.thank-text {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #2c2c54;
+}
+
+.thank-text span {
+    display: block;
+    margin-top: 8px;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    color: #6f42c1;
+}
+@media (max-width: 600px) {
+    .thank-img {
+        width: 260px;
+    }
+
+    .thank-text {
+        font-size: 26px;
+    }
+}
